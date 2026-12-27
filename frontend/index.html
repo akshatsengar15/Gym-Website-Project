@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulse Fitness | Feel The Pulse</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            PULSE<span>〰</span>
+            <small>FITNESS</small>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#programs">PROGRAMS</a>
+            <a href="#membership">MEMBERSHIP</a>
+            <a href="#trainers">TRAINERS</a>
+            <a href="#schedule">SCHEDULE</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+
+        <a href="#membership" class="btn nav-btn">JOIN NOW</a>
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO PULSE FITNESS</p>
+
+            <h1>FEEL THE<br><span>PULSE</span></h1>
+
+            <p class="hero-text">
+                STRONGER BODY. STRONGER MIND.<br>
+                BETTER YOU.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#membership" class="btn">JOIN NOW</a>
+                <a href="#programs" class="btn outline-btn">VIEW PROGRAMS</a>
+            </div>
+        </div>
+
+        <div class="hero-features">
+            <div>
+                <span>♜</span>
+                <h4>TOP EQUIPMENT</h4>
+                <p>Premium strength & cardio equipment</p>
+            </div>
+
+            <div>
+                <span>♙</span>
+                <h4>EXPERT COACHES</h4>
+                <p>Certified trainers here to help you succeed</p>
+            </div>
+
+            <div>
+                <span>♡</span>
+                <h4>RESULTS DRIVEN</h4>
+                <p>Programs designed for real results</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT + MEMBERSHIP -->
+    <section class="membership-section" id="membership">
+
+        <div class="about-box" id="about">
+            <p class="eyebrow">WHY CHOOSE US?</p>
+            <h2>MORE THAN<br>JUST A GYM</h2>
+            <p>
+                We're a community built on motivation,
+                dedication, and the pursuit of becoming your best self.
+            </p>
+            <a href="#contact" class="btn outline-btn">LEARN MORE</a>
+        </div>
+
+        <div class="plans-box">
+            <p class="eyebrow">MEMBERSHIP PLANS</p>
+
+            <div class="plans">
+
+                <div class="plan-card">
+                    <span class="plan-icon">ϟ</span>
+                    <h3>BASIC</h3>
+                    <h2>$29<span>/MONTH</span></h2>
+                    <ul>
+                        <li>Gym Access</li>
+                        <li>Basic Equipment</li>
+                        <li>Locker Room Access</li>
+                    </ul>
+                    <button class="btn plan-btn" data-plan="Basic">CHOOSE PLAN</button>
+                </div>
+
+                <div class="plan-card popular">
+                    <span class="popular-label">MOST POPULAR</span>
+                    <span class="plan-icon">☆</span>
+                    <h3>PLUS</h3>
+                    <h2>$49<span>/MONTH</span></h2>
+                    <ul>
+                        <li>Gym Access</li>
+                        <li>All Equipment</li>
+                        <li>Group Classes</li>
+                        <li>Locker Room Access</li>
+                    </ul>
+                    <button class="btn plan-btn" data-plan="Plus">CHOOSE PLAN</button>
+                </div>
+
+                <div class="plan-card">
+                    <span class="plan-icon">♛</span>
+                    <h3>PRO</h3>
+                    <h2>$69<span>/MONTH</span></h2>
+                    <ul>
+                        <li>All Equipment</li>
+                        <li>Group Classes</li>
+                        <li>Personal Training</li>
+                        <li>Locker Room Access</li>
+                    </ul>
+                    <button class="btn plan-btn" data-plan="Pro">CHOOSE PLAN</button>
+                </div>
+
+                <div class="plan-card">
+                    <span class="plan-icon">◇</span>
+                    <h3>VIP</h3>
+                    <h2>$99<span>/MONTH</span></h2>
+                    <ul>
+                        <li>All Equipment</li>
+                        <li>Unlimited Classes</li>
+                        <li>Personal Training</li>
+                        <li>Nutrition Guidance</li>
+                        <li>Locker Room Access</li>
+                    </ul>
+                    <button class="btn plan-btn" data-plan="VIP">CHOOSE PLAN</button>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- PROGRAMS -->
+    <section class="program-section" id="programs">
+
+        <p class="eyebrow">OUR PROGRAMS</p>
+
+        <div class="program-layout">
+
+            <div class="program-card">
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600" alt="Strength training">
+                <div class="program-info">
+                    <h3>STRENGTH TRAINING</h3>
+                    <p>Build muscle and get stronger with proven programs.</p>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=600" alt="HIIT workout">
+                <div class="program-info">
+                    <h3>HIIT WORKOUTS</h3>
+                    <p>High intensity workouts to burn fat and boost endurance.</p>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600" alt="Yoga">
+                <div class="program-info">
+                    <h3>YOGA & MOBILITY</h3>
+                    <p>Improve flexibility, reduce stress and recover your body.</p>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=600" alt="Boxing">
+                <div class="program-info">
+                    <h3>BOXING & CONDITIONING</h3>
+                    <p>Build power, speed and confidence with boxing-style training.</p>
+                </div>
+            </div>
+
+            <div class="facility-card">
+                <h2>STATE OF THE ART FACILITY</h2>
+                <p>BUILT FOR YOUR RESULTS.</p>
+                <a href="#contact" class="btn">TAKE A TOUR</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRAINERS -->
+    <section class="trainer-section" id="trainers">
+        <p class="eyebrow">MEET OUR TEAM</p>
+        <h2>EXPERT <span>COACHES</span></h2>
+
+        <div class="trainer-grid">
+            <div class="trainer-card">
+                <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=600" alt="Trainer">
+                <h3>Rahul Sharma</h3>
+                <p>Strength Coach</p>
+            </div>
+
+            <div class="trainer-card">
+                <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600" alt="Trainer">
+                <h3>Aman Verma</h3>
+                <p>Fitness Coach</p>
+            </div>
+
+            <div class="trainer-card">
+                <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=600" alt="Trainer">
+                <h3>Priya Singh</h3>
+                <p>Yoga Instructor</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SCHEDULE -->
+    <section class="schedule-section" id="schedule">
+        <p class="eyebrow">PLAN YOUR WORKOUT</p>
+        <h2>GYM <span>SCHEDULE</span></h2>
+
+        <div class="schedule-table">
+            <div class="schedule-row">
+                <strong>Monday - Friday</strong>
+                <span>5 AM - 10 PM</span>
+            </div>
+            <div class="schedule-row">
+                <strong>Saturday</strong>
+                <span>7 AM - 8 PM</span>
+            </div>
+            <div class="schedule-row">
+                <strong>Sunday</strong>
+                <span>8 AM - 6 PM</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TESTIMONIAL + CTA -->
+    <section class="testimonial-section">
+
+        <div class="testimonial">
+            <p class="eyebrow">MEMBER RESULTS</p>
+            <h2>“</h2>
+            <p>
+                Pulse Fitness changed my life.
+                The coaches, the community, and the programs
+                keep me motivated every day!
+            </p>
+            <h4>— JESSICA M.</h4>
+        </div>
+
+        <div class="cta">
+            <h2>READY TO<br>TRANSFORM?</h2>
+            <p>Join Pulse Fitness today and start your journey to a stronger you.</p>
+            <a href="#membership" class="btn dark-btn">JOIN NOW →</a>
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT / ENQUIRY -->
+    <section class="contact-section" id="contact">
+        <p class="eyebrow">GET STARTED</p>
+        <h2>START YOUR <span>JOURNEY</span></h2>
+
+        <form id="enquiryForm" class="contact-form">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+
+            <select id="plan" required>
+                <option value="">Choose a membership plan</option>
+                <option>Basic</option>
+                <option>Plus</option>
+                <option>Pro</option>
+                <option>VIP</option>
+            </select>
+
+            <textarea id="message" placeholder="Your message"></textarea>
+            <button class="btn" type="submit">SEND ENQUIRY</button>
+        </form>
+
+        <p id="formMessage"></p>
+    </section>
+
+
+    <!-- GYM LOCATION -->
+    <section class="location-section" id="location">
+
+        <p class="eyebrow">FIND US</p>
+        <h2>VISIT OUR <span>GYM</span></h2>
+
+        <div class="location-container">
+
+            <div class="location-info">
+                <h3>PULSE FITNESS</h3>
+
+                <p>
+                    <span>📍</span>
+                    117/H-2, Pandu Nagar,<br>
+                    Kanpur, Uttar Pradesh, India.
+                </p>
+
+                <p>🕒 Monday - Friday: 5 AM - 10 PM</p>
+                <p>📞 +91 9876543210</p>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=117%2FH-2%2C+Pandu+Nagar%2C+Kanpur%2C+Uttar+Pradesh"
+                    target="_blank" rel="noopener noreferrer" class="btn">
+                    GET DIRECTIONS →
+                </a>
+
+                <a href="tel:+919876543210" class="btn call-btn">
+                    ☎ CALL NOW
+                </a>
+
+            </div>
+
+            <div class="map-container">
+                <iframe
+                    src="https://maps.google.com/maps?q=Pandu%20Nagar%2C%20Kanpur%2C%20Uttar%20Pradesh&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    width="100%" height="350" style="border:0;" loading="lazy" allowfullscreen
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-grid">
+            <div>
+                <h2 class="logo">PULSE<span>〰</span><small>FITNESS</small></h2>
+                <div class="social-links">
+
+                    <a href="https://instagram.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://facebook.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer"
+                        aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://youtube.com/@YOUR_USERNAME" target="_blank" rel="noopener noreferrer"
+                        aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                    <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+                        aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                </div>
+            </div>
+
+            <div>
+                <h4>QUICK LINKS</h4>
+                <a href="#about">About Us</a>
+                <a href="#programs">Programs</a>
+                <a href="#membership">Membership</a>
+                <a href="#schedule">Schedule</a>
+            </div>
+
+            <div>
+                <h4>CONTACT US</h4>
+                <p>Kanpur, Uttar Pradesh</p>
+                <p>+91 9876543210</p>
+                <p>info@pulsefitness.com</p>
+            </div>
+
+            <div>
+                <h4>HOURS</h4>
+                <p>Mon - Fri: 5AM - 10PM</p>
+                <p>Saturday: 7AM - 8PM</p>
+                <p>Sunday: 8AM - 6PM</p>
+            </div>
+        </div>
+
+        <p class="copyright">© 2026 Pulse Fitness. All Rights Reserved.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

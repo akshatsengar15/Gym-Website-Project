@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulse Fitness | Admin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/admin-favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="admin-body">
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar">
+            <h2 class="admin-logo">PULSE<span>.</span></h2>
+            <p class="sidebar-label">MENU</p>
+
+            <a href="#" class="sidebar-link active">
+                <i class="fa-solid fa-chart-line"></i> Dashboard
+            </a>
+
+            <a href="#enquiries" class="sidebar-link">
+                <i class="fa-solid fa-users"></i> Enquiries
+            </a>
+
+            <div class="sidebar-bottom">
+                <span class="status-dot"></span> System Online
+            </div>
+        </aside>
+
+        <main class="admin-main">
+
+            <header class="admin-header">
+                <div>
+                    <p class="admin-eyebrow">OVERVIEW</p>
+                    <h1>Dashboard</h1>
+                    <p class="admin-subtitle">Welcome back, Admin.</p>
+                </div>
+
+                <div class="admin-profile">
+                    <div class="profile-icon">A</div>
+                    <div>
+                        <strong>Administrator</strong>
+                        <small>Gym Manager</small>
+                    </div>
+                </div>
+            </header>
+
+            <section class="admin-stats">
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Total Enquiries</span>
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <h2 id="totalEnquiries">0</h2>
+                    <p>All customer enquiries</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Latest Activity</span>
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h2 class="stat-highlight">LIVE</h2>
+                    <p>Connected to your database</p>
+                </div>
+            </section>
+
+            <section class="enquiry-section" id="enquiries">
+                <div class="section-heading">
+                    <div>
+                        <p class="admin-eyebrow">CUSTOMER MANAGEMENT</p>
+                        <h2>Recent Enquiries</h2>
+
+                    </div>
+                    <button class="refresh-btn" onclick="loadEnquiries()">
+                        <i class="fa-solid fa-rotate"></i> Refresh
+                    </button>
+                </div>
+                <div class="table-controls">
+
+                    <input type="text" id="searchInput" placeholder="Search name, email or phone...">
+
+                    <select id="planFilter">
+                        <option value="all">All Plans</option>
+                        <option value="Basic">Basic</option>
+                        <option value="Plus">Plus</option>
+                        <option value="Pro">Pro</option>
+                        <option value="VIP">VIP</option>
+                    </select>
+
+                </div>
+                <div class="table-wrapper admin-table-wrapper">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Customer</th>
+                                <th>Phone</th>
+                                <th>Plan</th>
+                                <th>Message</th>
+                                <th>Date</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="enquiryTable">
+                            <tr>
+                                <td colspan="6">Loading enquiries...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <footer class="admin-footer">
+                PULSE FITNESS ADMIN PANEL <span>•</span> ALL RIGHTS RESERVED
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>
